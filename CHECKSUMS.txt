@@ -1,0 +1,20 @@
+Disk Auditor for Windows.exe  (v1.0.0, 2026-02-22)
+Size: 66,460,059 bytes (63.4 MB)
+
+SHA-256:
+8f75adf9aa27f3e887f57361c0f72217af15ea799ba5b7e091410d82c9ac473c
+
+SHA-512:
+e508c5c7af1469c8c15204816690da83c47f71f4df966ce5e6272404e7b7b796b04067eccb2fb8a211593831fbfe91d4e253b98a6d79e0af46a4b1a5b49e9124
+
+--- Verification ---
+
+PowerShell:
+  (Get-FileHash "Disk Auditor for Windows.exe" -Algorithm SHA256).Hash
+  (Get-FileHash "Disk Auditor for Windows.exe" -Algorithm SHA512).Hash
+
+Linux / macOS / Git Bash:
+  sha256sum "Disk Auditor for Windows.exe"
+  sha512sum "Disk Auditor for Windows.exe"
+
+Compare the output against the hashes above. If they match, the file has not been tampered with.
